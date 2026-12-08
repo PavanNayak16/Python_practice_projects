@@ -1,4 +1,4 @@
-#Store marksof 5 subjects in separate variables.
+#Store marksof 5 subjects in separate variables
 subject_1= 70
 subject_2=75
 subject_3=50
