@@ -14,16 +14,6 @@ Welcome to my Python learning repository! As a **BCA Student**, I created this r
 
 ---
 
-### 🛠️ Technologies & Tools
+### 🛠️ Technologies Used
 * **Language:** Python 3
-* **Tools:** Git, GitHub, VS Code
-
----
-
-### 🚀 How to Run Locally
-1. Ensure **Python** is installed on your computer or mobile IDE.
-2. Clone this repository or download any `.py` file.
-3. Run the program using the command:
-   ```bash
-   python filename.py
-   ```
+* **Version Control:** GitHub
