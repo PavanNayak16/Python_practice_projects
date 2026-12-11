@@ -13,7 +13,7 @@ Welcome to my Python learning repository! As a **BCA Student**, I created this r
 | 02 | [02_variables_and_operators.py](02_variables_and_operators.py) | Data types, variable swapping, `type()` checking, and arithmetic operators |
 | 03 | [03_Subject_calculator.py](03_Subject_calculator.py) | Student marks calculator for total, average, and percentage across 5 subjects |
 | 04 | [04_input_practice.py](04_input_practice.py) | User input (`input()`, `int()`), f-strings, arithmetic, and area calculations |
-| 05 | [05_string_manipulation.py (05_string_manipulation.py) | String methods (`upper()`, `lower()`, `title()`, `strip()`, `replace()`), indexing, and repetition (`*`) |
+| 05 | [05_string_manipulation.py](05_string_manipulation.py) | String methods (`upper()`, `lower()`, `title()`, `strip()`, `replace()`), indexing, and repetition (`*`) |
 
 
 ### 🛠️ Technologies Used
