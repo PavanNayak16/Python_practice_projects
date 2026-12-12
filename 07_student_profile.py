@@ -1,0 +1,22 @@
+student_name=input("Enter a student name :")
+student_age=int(input("Enter a student age : "))
+clg_name=input("Enter a college name :")
+course_name=input("Enter a course name :")
+email=input("Enter a  student Email address :")
+p_no=input("Enter a phone number :")
+print(student_name.upper( ))
+print(student_name.lower( ))
+print(clg_name.title( ))
+print(clg_name.replace(" ","_" ))
+print(student_name[0])
+print(student_name[1])
+
+print("_______STUDENT PROFILE________")
+print(f"Student Name : {student_name}")
+print(f"Student Age :{student_age}")
+print(f"College Name : {clg_name}")
+print(f"Course Name : {course_name}")
+print(f"Email Id : {email}")
+print(f"phone no :{p_no}")
+
+
