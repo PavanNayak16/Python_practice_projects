@@ -16,6 +16,7 @@ Welcome to my Python learning repository! As a **BCA Student**, I created this r
 | 05 | [05_string_manipulation.py](05_string_manipulation.py) | String methods (`upper()`, `lower()`, `title()`, `strip()`, `replace()`), indexing, and repetition (`*`) |
 | 06 | [06_student_profile.py](06_student_profile.py) | Student profile generator using `input()`, string methods (`upper()`, `lower()`, `title()`, `replace()`), indexing, and f-strings |
 | 07 | [07_hotel_booking_system.py](07_hotel_booking_system.py) | Hotel booking cost calculator using arithmetic, comparison (`>`), membership (`in`), and logical (`and`) operators |
+| 08 | [08_lists_and_matrices.py](08_lists_and_matrices.py) | List operations (`append()`, `remove()`, `len()`), indexing, and 2D nested lists (matrix) |
 
 
 
